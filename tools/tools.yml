@@ -115,7 +115,7 @@
   href: "https://bioconductor.org/packages/release/bioc/html/NOISeq.html"
   image: images/2025-10_Logos_Sonia_NOISeq.png
   date: 2015-07
-  categories: [R, Package, NGS, differential expression, quality control]
+  categories: [R, Package, NGS, Differential Expression, Quality Control]
   description: "R package for quality control of read counts from NGS data and non-parametric differential expression."
   links:
     - label: "Bioconductor"
