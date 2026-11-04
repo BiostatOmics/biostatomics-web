@@ -1,4 +1,24 @@
 # --- 2026 ---
+- title: "MOREcells"
+  href: "https://github.com/BiostatOmics/MOREcells"
+  image: images/morecells-logo.webp
+  date: 2026-11
+  categories: [R, Package, Multi-omics, Single-cell]
+  description: "Analyze gene regulation and multi-omic single-cell data by modeling target omic expression as a function of experimental variables alongside potential regulators of a given target feature, while maintaining single-cell resolution and hierarchical data structure."
+  links:
+    - label: "GitHub"
+      icon: github
+      url: "https://github.com/BiostatOmics/MOREcells"
+- title: "scNovoMOSIM"
+  href: "https://github.com/BiostatOmics/scNovoMOSIM"
+  image: images/scnovomosim-logo.webp
+  date: 2026-11
+  categories: [R, Package, Multi-omics, Single-cell]
+  description: "Single cell de Novo simulator for paired scRNA-seq + scATAC-seq data with ground-truth gene regulatory networks"
+  links:
+    - label: "GitHub"
+      icon: github
+      url: "https://github.com/BiostatOmics/MOREcells"
 - title: "MOREshiny"
   href: "https://github.com/BiostatOmics/MOREshiny"
   image: images/more-shiny-logo.webp
@@ -47,7 +67,6 @@
 
 - title: "MOSim"
   href: "https://doi.org/doi:10.18129/B9.bioc.MOSim"
-  # MOSim has no logo, the alternative is to plot its GitHub preview.
   image: images/mosim-logo.webp
   date: 2025-03
   categories: [R, Package, Multi-omics]
