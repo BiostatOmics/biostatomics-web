@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/projects.html",
-    "items": []
-  },
-  {
     "listing": "/tools/index.html",
     "items": []
   },
@@ -20,6 +16,10 @@
   },
   {
     "listing": "/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/projects.html",
     "items": []
   }
 ]
