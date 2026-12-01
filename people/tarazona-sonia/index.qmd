@@ -2,7 +2,7 @@
 title: Dr. Sonia Tarazona
 description: Statistics Associate Professor
 subtitle: BiostatOmics PI
-image: Sonia2026.jpg
+image: Sonia2026_v2.jpg
 
 last: Tarazona
 first: Sonia
